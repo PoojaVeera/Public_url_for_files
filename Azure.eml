@@ -1,0 +1,65 @@
+Received: from PNYP287MB3971.INDP287.PROD.OUTLOOK.COM (2603:1096:c01:288::19)
+ by MAZP287MB0518.INDP287.PROD.OUTLOOK.COM with HTTPS; Tue, 20 Jan 2026
+ 11:14:54 +0000
+Received: from MAZP287MB0518.INDP287.PROD.OUTLOOK.COM (2603:1096:a01:cd::5) by
+ PNYP287MB3971.INDP287.PROD.OUTLOOK.COM (2603:1096:c01:288::19) with Microsoft
+ SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id
+ 15.20.9542.2; Tue, 20 Jan 2026 11:14:53 +0000
+Received: from MAZP287MB0518.INDP287.PROD.OUTLOOK.COM
+ ([fe80::447b:6420:744e:38a2]) by MAZP287MB0518.INDP287.PROD.OUTLOOK.COM
+ ([fe80::447b:6420:744e:38a2%6]) with mapi id 15.20.9542.007; Tue, 20 Jan 2026
+ 11:14:53 +0000
+From: Pravin Chaugule <pravinchaugule@content25.onmicrosoft.com>
+To: Pravin Chaugule <pravinchaugule@content25.onmicrosoft.com>
+Subject: Azure
+Thread-Topic: Azure
+Thread-Index: AQHcif4A/yvciYkVsUy1Qs5DQuzl9A==
+Date: Tue, 20 Jan 2026 11:14:52 +0000
+Message-ID:
+	<MAZP287MB0518EC137ED0F8117D3DD37C9689A@MAZP287MB0518.INDP287.PROD.OUTLOOK.COM>
+Accept-Language: en-US
+Content-Language: en-US
+X-MS-Exchange-Organization-AuthAs: Internal
+X-MS-Exchange-Organization-AuthMechanism: 04
+X-MS-Exchange-Organization-AuthSource: MAZP287MB0518.INDP287.PROD.OUTLOOK.COM
+X-MS-Has-Attach:
+X-MS-Exchange-Organization-Network-Message-Id:
+	6ab3326b-16de-45ce-9648-08de58152296
+X-MS-Exchange-Organization-SCL: 1
+X-MS-TNEF-Correlator:
+X-MS-Exchange-Organization-RecordReviewCfmType: 0
+msip_labels:
+x-ms-publictraffictype: Email
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:0;jmr:0;auth:0;dest:I;ENG:(910005)(944506478)(944626604)(920097)(425001)(930201)(20251009114)(140003);
+X-Microsoft-Antispam-Message-Info:
+	Dm79clW+R/sAV41DjtfQQYlJylejWJTpZW/JVM2N6DUheDDYgX1mlSNrdPTurCMkt0YrI81xDc5KYwFY7YQ0q++DyZZM/vU06Q69IY6FtLQQLSfyBzN2UrHd9jEGjqf3GuZzw5yQUzgoXxqU3IsDNEmRuwrcufYZPoV01395PxlVBeOQVqhX5DiDLCrogwOVkkKa4TiFPepqmkd+3WbW/uilWtKuL1WS5PC/Ru+k/yHxHRgtpZJEPl+1B0k2DgFK0d5MHDmXn46P9EaJYZYlZYcp27q1NaVEzbKmUr4ZaRo0t57FD9lLCOzPk8vzv6mq9OpVUxyvPjhdj2PD3TGKn+qvoIRYlPVHGMptqgEIq7J7aiOE9AiUznlFHE29lUhguuwJSciTwqhf/1PhbaZbYZuw+qk4FurGvrsGNNWcivnd47MZjrZ9y5I1n5qOmYT8Vdv3CoCbwQkuSCSMLyZoWEK443l67oVhdzDcTJgbMl3waAd0zpcO+Xo+IHB2KbgNL4S15565xnhM+sKsX0QWJgnPNYv8HzWYJx+IQG327bc=
+Content-Type: multipart/alternative;
+	boundary="_000_MAZP287MB0518EC137ED0F8117D3DD37C9689AMAZP287MB0518INDP_"
+MIME-Version: 1.0
+
+--_000_MAZP287MB0518EC137ED0F8117D3DD37C9689AMAZP287MB0518INDP_
+Content-Type: text/plain; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+https://aka.ms/olksideload
+
+--_000_MAZP287MB0518EC137ED0F8117D3DD37C9689AMAZP287MB0518INDP_
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<html>
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Diso-8859-=
+1">
+<style type=3D"text/css" style=3D"display:none;"> P {margin-top:0;margin-bo=
+ttom:0;} </style>
+</head>
+<body dir=3D"ltr">
+<div style=3D"font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, =
+Calibri, Helvetica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);">
+<a href=3D"https://aka.ms/olksideload">https://aka.ms/olksideload</a></div>
+</body>
+</html>
+
+--_000_MAZP287MB0518EC137ED0F8117D3DD37C9689AMAZP287MB0518INDP_--
